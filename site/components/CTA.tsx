@@ -63,7 +63,7 @@ export default function CTA() {
                 , on real Klang Valley road times rather than a canned
                 recording.{" "}
                 <a
-                  href="https://github.com/SalNexflow/waypoint"
+                  href="https://github.com/Solasta97/waypoint"
                   className="font-medium text-accent underline decoration-line-strong underline-offset-2 transition-colors hover:decoration-accent"
                   rel="noreferrer"
                 >
